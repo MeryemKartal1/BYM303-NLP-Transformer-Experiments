@@ -1,0 +1,23 @@
+IMDB TRANSFORMER DENEY KONTROL RAPORU
+CSV satir sayisi: 45
+Bulunan modeller: ['bert', 'distilbert', 'roberta']
+Bulunan veri oranlari: [0.2, 0.5, 1.0]
+distilbert % 20: 5 kayit
+distilbert % 50: 5 kayit
+distilbert %100: 5 kayit
+bert       % 20: 5 kayit
+bert       % 50: 5 kayit
+bert       %100: 5 kayit
+roberta    % 20: 5 kayit
+roberta    % 50: 5 kayit
+roberta    %100: 5 kayit
+NOT: Peak RAM Mean/Std degerleri rep 0 haric (n=4) hesaplanir.
+
+UYARILAR:
+bert %20: rep 0 Peak RAM (1891 MB), diger tekrarlarin medyaninin (605 MB) 2 kati ustunde.
+distilbert %20: rep 0 Peak RAM (1867 MB), diger tekrarlarin medyaninin (593 MB) 2 kati ustunde.
+distilbert %50: rep 0 Peak RAM (1379 MB), diger tekrarlarin medyaninin (594 MB) 2 kati ustunde.
+roberta %20: rep 0 Peak RAM (1917 MB), diger tekrarlarin medyaninin (607 MB) 2 kati ustunde.
+
+HATALAR:
+Zorunlu sutun hatasi bulunmadi.

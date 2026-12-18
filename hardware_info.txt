@@ -1,0 +1,15 @@
+OS: Windows-11-10.0.26300-SP0
+Python: 3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]
+CPU: 13th Gen Intel(R) Core(TM) i7-13620H
+CPU cekirdek (fiziksel/mantiksal): 10/16
+RAM: 15.6 GB
+GPU: NVIDIA GeForce RTX 4060 Laptop GPU
+VRAM: 8.0 GB
+NVIDIA surucu: 621.01
+CUDA (torch): 12.4
+torch: 2.6.0+cu124
+transformers: 5.27.1
+datasets: 5.2.0
+sklearn: 1.10.0
+codecarbon: 3.3.3
+psutil: 7.2.2

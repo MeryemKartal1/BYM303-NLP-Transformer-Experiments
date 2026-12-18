@@ -1,0 +1,4 @@
+idle_gpu_avg_W=14.87
+idle_gpu_temp_C=67.0
+idle_cpu_pct=3.9
+gpu_power_limit_W=nan
